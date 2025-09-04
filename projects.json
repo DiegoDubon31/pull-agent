@@ -1,0 +1,4 @@
+{
+  "planillaweb": { "path": "/work/planillaweb", "post": "true" },
+  "intranet":    { "path": "/work/intranet",    "post": "" }
+}
